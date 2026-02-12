@@ -1,0 +1,69 @@
+<mvc:View 
+    xmlns:mvc="sap.ui.core.mvc" 
+    xmlns="sap.m" 
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    controllerName="formexercise.controller.Exercise1"
+    displayBlock="true">
+    
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <VBox id="idVBox" class="sapUiSmallMargin">
+                <f:SimpleForm 
+                    id="idSimpleForm" 
+                    editable="true" 
+                    layout="ResponsiveGridLayout" 
+                    title="Address" 
+                    labelSpanXL="3" labelSpanL="3" labelSpanM="3" labelSpanS="12" 
+                    adjustLabelSpan="false" 
+                    emptySpanXL="4" emptySpanL="4" emptySpanM="4" emptySpanS="0" 
+                    columnsXL="1" columnsL="1" columnsM="1" 
+                    singleContainerFullSize="false">
+                    <f:content>
+                        <Label id="idLblName" text="Name" />
+                        <Input id="idInptName" value="" />
+                        <Label id="idLblStrtNo" text="Street/No." />
+                        <Input id="idInputStreet" value="">
+                            <layoutData>
+                                <l:GridData id="gridInputStreet" span="XL3 L3 M3 S12"/>
+                            </layoutData>
+                        </Input>
+                        <Input id="idInputNo" value="">
+                                <layoutData>
+                                <l:GridData id="gridInputNo" span="XL2 L2 M2 S12"/>
+                            </layoutData>
+                        </Input>
+                        
+                        <Label id="idLblZipCity" text="Zip Code/City:" />
+                        <Input id="idInputZip" value="">
+                            <layoutData>
+                                <l:GridData id="gridInputZip" span="XL1 L1 M1 S12"/>
+                            </layoutData>
+                        </Input>
+                        <Input id="idInputCity" value="">
+                            <layoutData>
+                                <l:GridData id="gridInputCity" span="XL4 L4 M4 S12"/>
+                            </layoutData>
+                        </Input>
+                        <Label id="idLblCountry" text="Country" />
+                        <Select id="idSelCountry" forceSelection="false">
+                            <items>
+                                <core:Item id="idItm1" text="Germany"/>
+                                <core:Item id="idItm2" text="Philippines" />
+                                <core:Item id="idItm3" text="Japan"/>
+                            </items>
+                        </Select>
+                    </f:content>
+                </f:SimpleForm>
+            </VBox>
+        </content>
+        <footer>
+            <OverflowToolbar id="idOFTFooter">
+                <ToolbarSpacer id="idTSpacerFooter"/>
+                <Button id="idBtnClear" text="Clear" press="onPressClear"/>
+                <Button id="idBtnSave" text="Save" press="onPressSave"/>
+            </OverflowToolbar>
+        </footer>
+    </Page>
+</mvc:View>
